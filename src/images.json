@@ -300,5 +300,29 @@
   "w": 2200,
   "h": 1467,
   "alt": "Stainless commercial kitchen with a seamless floor"
+ },
+ "drivewayBefore": {
+  "base": "/images/before-after/driveway-before-bare-concrete",
+  "widths": [
+   480,
+   800,
+   1200,
+   1549
+  ],
+  "w": 1549,
+  "h": 1015,
+  "alt": "Bare, weathered concrete driveway leading to a two-door garage before coating"
+ },
+ "drivewayAfter": {
+  "base": "/images/before-after/driveway-after-gray-flake-coating",
+  "widths": [
+   480,
+   800,
+   1200,
+   1549
+  ],
+  "w": 1549,
+  "h": 1015,
+  "alt": "Rendering of the same driveway finished with a gray decorative flake coating and glossy topcoat"
  }
 }
