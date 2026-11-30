@@ -378,6 +378,6 @@ export function renderHome() {
     description,
     canonical: '/',
     preload: bg('heroDesert', 2200),
-    schema: [businessSchema(), faqSchema(faqs), { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: site.domain + '/' }],
+    schema: [businessSchema(), faqSchema(faqs), { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${site.domain}/#website`, url: `${site.domain}/`, name: site.name, alternateName: 'Epoxy Flooring Kingman AZ' }],
   }) + header('home') + body + footer();
 }
