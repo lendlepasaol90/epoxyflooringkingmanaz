@@ -60,6 +60,33 @@ export function renderHome() {
     </div>
   </section>
 
+  <!-- 1b. BEFORE & AFTER -->
+  <section class="section ba-sec" aria-labelledby="ba-title">
+    <div class="wrap">
+      <div class="section-head section-head--split reveal">
+        <div><p class="eyebrow">Before &amp; after</p><h2 id="ba-title">What a flake coating does for tired concrete.</h2></div>
+        <p>Drag the handle, or use your arrow keys, to compare a weathered driveway slab with a gray flake finish under a glossy, sealed topcoat.</p>
+      </div>
+      <div class="ba reveal" data-ba style="--pos:50%">
+        <figure class="ba__layer">
+          ${img('drivewayAfter', { sizes: '(max-width: 1280px) 94vw, 1240px' })}
+          <figcaption class="ba__tag ba__tag--after" aria-hidden="true">After</figcaption>
+        </figure>
+        <figure class="ba__layer ba__layer--before">
+          ${img('drivewayBefore', { sizes: '(max-width: 1280px) 94vw, 1240px' })}
+          <figcaption class="ba__tag ba__tag--before" aria-hidden="true">Before</figcaption>
+        </figure>
+        <span class="ba__handle" aria-hidden="true"><i></i></span>
+        <input class="ba__range" type="range" min="0" max="100" step="1" value="50" aria-label="Before and after comparison: move left to see more of the coated driveway, right to see more of the bare concrete" data-ba-range>
+      </div>
+      <div class="ba__work reveal">
+        <h3>The work behind the finish</h3>
+        <p>A driveway coating like this starts with diamond grinding to open the concrete, followed by crack and joint repair. A pigmented base coat goes down next, decorative flake is broadcast into it while it is still wet, and a UV-stable polyaspartic topcoat seals everything in. The result is even color from the garage door to the street, a surface that sheds oil and tire marks, and enough texture to stay sure-footed.</p>
+        <p class="ba__fine">Illustrative comparison: the “after” view is a digital rendering of a gray flake system on the same driveway, not a photograph of a completed project.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- 2. INTRO -->
   <section class="intro section" id="about">
     <div class="wrap intro__grid">
@@ -351,6 +378,6 @@ export function renderHome() {
     description,
     canonical: '/',
     preload: bg('heroDesert', 2200),
-    schema: [businessSchema(), faqSchema(faqs), { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: site.domain + '/' }],
+    schema: [businessSchema(), faqSchema(faqs), { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${site.domain}/#website`, url: `${site.domain}/`, name: site.name, alternateName: 'Epoxy Flooring Kingman AZ' }],
   }) + header('home') + body + footer();
 }
